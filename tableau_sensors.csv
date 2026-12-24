@@ -1,0 +1,78 @@
+location_id,place,location_type,latitude,longitude,avg_hourly_count,weekend_share_pct
+2,Bourke Street Mall (South),Outdoor,-37.81380668,144.96516718,636.8,31.2
+3,Melbourne Central,Outdoor,-37.81101524,144.96429485,1150.5,31.7
+4,Town Hall (West),Outdoor,-37.81487988,144.9660878,1541.7,31.4
+5,Princes Bridge,Outdoor,-37.81874249,144.96787656,1087.0,34.3
+6,Flinders Underpass - Myki Barriers,Outdoor,-37.81907439,144.96557866,399.2,20.0
+9,Southern Cross Station,Outdoor,-37.81982992,144.95102555,525.8,5.7
+10,Victoria Point,Outdoor,-37.81876474,144.94710545,98.6,20.9
+11,Docklands Waterfront City Building Side,Outdoor,-37.81566651,144.93974366,132.1,36.4
+12,New Quay,Outdoor,-37.81457988,144.94292398,208.3,35.4
+14,Sandridge Bridge,Outdoor,-37.82011242,144.96291897,324.7,26.4
+17,Collins Place (South),Outdoor,-37.81362543,144.97323591,385.2,13.2
+18,Collins Place (North),Outdoor,-37.81344862,144.97305353,229.3,9.7
+19,Chinatown-Swanston St (North),Outdoor,-37.81237202,144.96550671,539.3,34.2
+20,Chinatown-Lt Bourke St (South),Outdoor,-37.81172914,144.9682466,355.3,37.9
+21,155-161 Russell Street,Outdoor,-37.81267313,144.96788288,421.1,33.2
+23,Spencer St-Collins St (South),Outdoor,-37.81909256,144.95452748,350.4,17.3
+24,Spencer St-Collins St (North),Outdoor,-37.81887963,144.95449198,922.8,20.7
+25,Melbourne Convention Exhibition Centre,Outdoor,-37.82401776,144.95604426,683.5,35.8
+27,QV Market-Peel St,Outdoor,-37.80606888,144.95644692,152.0,36.8
+29,St Kilda Rd-Alexandra Gardens,Outdoor,-37.8199817,144.96872865,367.9,36.8
+30,Lonsdale St (South),Outdoor,-37.8112185,144.96656806,429.2,35.5
+31,Lygon St (West),Outdoor,-37.80169681,144.96658911,211.4,38.3
+35,Southbank Promenade,Outdoor,-37.82018685,144.96508508,1266.9,30.7
+36,Queen St (West),Outdoor,-37.81652527,144.96121062,228.2,23.4
+40,Lonsdale St-Spring St (West),Outdoor,-37.80999341,144.97227587,224.7,21.5
+41,Flinders La-Swanston St (West),Outdoor,-37.81668634,144.96689733,1555.2,29.9
+42,Grattan St-Swanston St (West),Outdoor,-37.80008566,144.96386412,187.8,11.3
+43,Monash Rd-Swanston St (West),Outdoor,-37.79844526,144.96411782,169.7,13.1
+44,Tin Alley-Swanston St (West),Outdoor,-37.79698741,144.96441306,83.8,17.3
+45,Little Collins St-Swanston St (East),Outdoor,-37.81414075,144.96609379,799.5,32.0
+47,Melbourne Central-Elizabeth St (East),Outdoor,-37.81258467,144.9625775,884.7,30.7
+49,QVM-Therry St (South),Outdoor,-37.80730068,144.95956055,370.6,33.9
+50,Faraday St-Lygon St (West),Outdoor,-37.79808192,144.96721013,228.1,34.0
+51,QVM-Franklin St (North),Outdoor,-37.80841815,144.95906316,117.2,31.6
+52,Elizabeth St-Lonsdale St (South),Outdoor,-37.81252157,144.9619401,372.3,30.2
+53,Collins Street (North),Outdoor,-37.81564191,144.965499,584.4,26.0
+54,Lincoln-Swanston (West),Outdoor,-37.804024,144.96308399,171.2,21.2
+56,Lonsdale St - Elizabeth St (North),Outdoor,-37.81234775,144.96153311,443.3,30.9
+58,Bourke St - Spencer St (North),Outdoor,-37.81686075,144.95358075,664.2,24.1
+59,Building 80 RMIT,Outdoor,-37.80825648,144.96304859,797.1,17.8
+61,RMIT Building 14,Outdoor,-37.80767455,144.96309114,514.3,21.4
+62,La Trobe St (North),Outdoor,-37.80996494,144.96216521,288.3,29.3
+63,231 Bourke St,Outdoor,-37.81333081,144.96675571,449.9,30.1
+66,"QV2 Apartments, 300 Swanston Street",Outdoor,-37.81057846,144.96444294,1233.1,29.8
+67,Flinders Ln -Degraves St (South),Outdoor,-37.81688755,144.96562569,508.1,25.8
+68,Flinders Ln -Degraves St (North),Outdoor,-37.8168479,144.96559789,328.2,27.6
+69,Flinders Ln -Degraves St (Crossing),Outdoor,-37.81687226,144.96559144,242.4,28.2
+70,Errol Street (East),Outdoor,-37.80456984,144.94946228,166.4,29.0
+71,Westwood Place,Outdoor,-37.81235775,144.97136962,23.3,14.4
+72,Flinders St- ACMI,Outdoor,-37.81726338,144.96872809,307.4,27.9
+75,Spring St- Flinders st (West),Outdoor,-37.81515276,144.97467661,65.9,24.8
+76,Macaulay Rd- Bellair St,Outdoor,-37.79453803,144.93036194,65.7,25.4
+77,Harbour Esplanade (West) - Pedestrian path,Outdoor,-37.81441438,144.94433026,207.1,34.1
+79,Flinders St (South),Outdoor,-37.81794046,144.96616678,526.3,30.9
+84,Elizabeth St - Flinders St (East) - New footpath,Outdoor,-37.81798049,144.96503383,1160.3,27.5
+85,Macaulay Rd (North),Outdoor,-37.79432415,144.92973378,98.8,27.6
+86,Queensberry St - Errol St (South),Outdoor,-37.80309992,144.94908064,62.4,27.5
+87,Errol St (West),Outdoor,-37.80454949,144.94921863,115.2,27.3
+107,Royal Mint 280 William St,Outdoor,-37.81246271,144.95690188,157.4,23.2
+109,La Trobe St- William St (South),Outdoor,-37.81193681,144.95621105,183.2,17.2
+117,114 Flinders Street Car Park Footpath,Outdoor,-37.81629332,144.97090877,225.8,27.6
+131,I-Hub Corner of King Street and Flinders Street (2-6 King),Outdoor,-37.82009057,144.95758725,159.7,32.1
+132,I-Hub Corner of King Street and Latrobe Street (317-335 King),Outdoor,-37.81267639,144.95386444,180.5,27.8
+133,I-Hub Southern Cross Station - Lonsdale Street Entrance - South,Outdoor,-37.81531435,144.95227769,638.7,26.1
+134,I-Hub Southern Cross Station - Bourke Street Entrance - North,Outdoor,-37.81694221,144.95303935,495.5,27.3
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,Outdoor,-37.8172861,144.95319102,470.4,28.6
+139,COM Pole 1647 - Sandridge Bridge Signal Box,Outdoor,-37.81959923,144.9632832,86.4,19.9
+141,Awning of Nationwide Parking 474 Flinders Street,Outdoor,-37.81997273,144.95834911,192.9,32.0
+142,Hamer Hall Entrance (COM Pole 1584),Outdoor,-37.81970749,144.96795734,488.3,36.6
+143,"Mounted on Toilet - Spencer Street, Batman Park",Outdoor,-37.821728,144.95557015,305.9,35.6
+162,iHub 489 Elizabeth Street,Outdoor,-37.80740397,144.95987909,501.5,34.5
+164,I-Hub 526 La Trobe Street (Footpath),Outdoor,-37.813005,144.95160411,122.7,26.8
+165,475 Spencer Street,Outdoor,-37.80953359,144.94939004,45.3,27.4
+166,484 Spencer Street,Outdoor,-37.80896733,144.94931703,57.5,29.2
+167,I-Hub 526 La Trobe Street (Crossing),Outdoor,-37.81304149,144.95155955,51.9,27.1
+179,61-67 Power Street Southbank,Outdoor,-37.82392385,144.96299677,76.4,29.1
+209,Flinders Underpass - Walkway,Outdoor,-37.81909037,144.96549709,688.1,29.2
