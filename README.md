@@ -1,15 +1,29 @@
 # Melbourne Pedestrian Activity: Weekday Patterns and Hybrid Work
 
-**Live dashboard:** [https://public.tableau.com/views/Book1_17980930798560/Dashboard1](https://public.tableau.com/views/Book1_17980930798560/Dashboard1)
+An analysis of hourly foot traffic from the City of Melbourne's Pedestrian Counting System, January 2025 to November 2026. I cleaned the data with Python, answered the questions with SQL (SQLite), and built a dashboard in Tableau Public.
+
+**Live dashboard:** https://public.tableau.com/views/Book1_17980930798560/Dashboard1
+
+[![Dashboard](dashboard.png)](https://public.tableau.com/views/Book1_17980930798560/Dashboard1)
 
 ## Question
 How do weekday and hourly patterns of foot traffic in Melbourne's CBD reflect hybrid work, which places are busiest, and is 2026 busier or quieter than 2025?
 
 ## Data
-- Source: City of Melbourne Open Data, Pedestrian Counting System (counts per hour) and Pedestrian Counting System - Sensor Locations
-- Licence / attribution: Data provided by the City of Melbourne. The dataset metadata I could access does not state a licence, so I have credited the source and only used the data for this non-commercial portfolio analysis. Check the dataset pages before reusing the data.
+- Source: City of Melbourne Open Data, Pedestrian Counting System (monthly counts per hour) and Pedestrian Counting System - Sensor Locations, from the City of Melbourne Open Data portal (data.melbourne.vic.gov.au)
+- Licence / attribution: Data provided by the City of Melbourne. The same dataset is listed on DataVic (https://discover.data.vic.gov.au/dataset/pedestrian-counting-system-counts-per-hour), where its licence is shown only as "other-open", which is not a specific named licence. I have credited the source and used the data only for this non-commercial portfolio analysis. Check the dataset pages for current terms before reusing the data.
 - Raw file coverage: 24 Dec 2024 to 23 Dec 2026 (1,635,608 hourly rows, 102 sensors with counts)
 - Analysis window: 1 Jan 2025 to 30 Nov 2026 (full calendar months only)
+
+## What is in this repository
+| File | Contents |
+|---|---|
+| `01_explore.py` | Checks the raw files (columns, missing values, duplicates, date range) |
+| `02_clean_and_load.py` | Cleans the data and loads it into SQLite |
+| `queries.sql` and `run_queries.py` | The SQL questions, and a script that runs them |
+| `03_export_for_tableau.py` | Creates the small summary tables used in Tableau |
+| `tableau_*.csv` | The three summary tables behind the dashboard |
+| `dashboard.png` | Screenshot of the dashboard |
 
 ## Method
 1. **Explored the raw data** (`01_explore.py`): checked columns, types, missing values, duplicates and date range. There were no duplicate rows and almost no zero counts. Two locations (28 and 78) had counts but were missing from the sensor file.
